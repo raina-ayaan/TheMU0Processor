@@ -1057,3 +1057,7 @@ FPGA board hardware
 MU0 contains only eight instructions and a single accumulator, making individual processor operations relatively easy to trace.
 
 At the same time, the memory-mapped peripherals and `piano.s` example demonstrate that even a very small instruction set can implement interactive applications using ordinary load, store, arithmetic, and branch instructions.
+
+## Images
+The boards provided by the University of Manchester (which inspired me to make a piano) look like this:
+![Lab Board](board.jpeg)
